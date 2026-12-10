@@ -28,3 +28,11 @@ Some of the main metrics used to understand the efficiency of each algorithms we
 ### Languages and Libraries:
 
 The python language was used in this project, along with sklearn and pandas libraries.
+
+### Branchs and pre-processing:
+
+We divided the project in five different branchs, in a way that the main branch contains the general pre-processing procedure and the other four branchs contain the content from main and its own specified pre-processing procedure.
+
+### Procedure:
+
+After the specified pre-processing is done, each algorithm is executed through stratified cross validation, using an 80/20 split, these algorithms generate an output specifying the general metrics for two different versions of hyperparameters combinations found by GridSearchCV function and a final comparisson of results of these combinations.
