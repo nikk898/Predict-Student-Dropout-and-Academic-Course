@@ -138,3 +138,7 @@ Figures (F1 macro, recall per class, confusion matrices and configurations) are 
 ## Authors
 
 Nicolas Honorato Lima, Patrick Ramos Barbosa and Eduardo Souza Rocha.
+
+## Disclaimer
+
+Some AI tools such as Claude and Opencode were used in this project.
